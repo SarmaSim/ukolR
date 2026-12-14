@@ -6,5 +6,5 @@ může se zde rovnou psát text bez # -PS. to je fajn
 
 změna
 
-# dělá nadpisy, 
+# pro nadpisy - #
 tady ve scriptu to vypadá tučně
